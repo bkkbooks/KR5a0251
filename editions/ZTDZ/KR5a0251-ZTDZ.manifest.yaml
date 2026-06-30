@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0251/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0251/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三天易髓
+  date: '2015-08-28 23:43:27.686598'
+  source:
+    repository: kanripo
+    path: KR5a0251
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0251_000-ZTDZ.yaml, hash: 'sha256:1b94cae81c20deacf1efee54a8c3dc282449d06dbb314d77ed6e510600578a19'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0251_000-ZTDZ.markers.yaml, hash: 'sha256:b871438eeb0195bc0c7da1804c35f32941ef876669e844dea25856c9f2b283c0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0251_SJB_000-040524b
+    span:
+    - body
+    - 0
+    - 3302
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:07b631c67697e4fe6472ebb94d4f99e6b07a9f51be966884a7d979f58995cdd7
